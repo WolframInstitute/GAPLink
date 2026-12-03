@@ -252,7 +252,7 @@ jobs:
             sudo wget zlib1g-dev
 
       - name: Set up GAP
-        uses: gap-actions/setup-gap@f12222f1b86ce1f8a246c4000abfd6e69893411c # v3
+        uses: gap-actions/setup-gap@104f33aab4e2e33cf119de621f28535160633cf9 # v3
         with:
           gap-version: ${{ matrix.gap-version }}
 
